@@ -1,0 +1,4 @@
+resource = "aws-instance" instance1 {
+    region = us north east
+    key = ssh-keypair
+    endpoint = 22
